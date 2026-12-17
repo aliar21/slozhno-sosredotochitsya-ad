@@ -1,113 +1,175 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Почему бывает трудно сосредоточиться и как вернуть внимание к важным делам.">
-  <title>Сложно сосредоточиться — заметки о внимании</title>
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="fonts/fonts.css">
-  <link rel="stylesheet" href="styles/globals.css">
-  <link rel="stylesheet" href="styles/variables.css">
-  <link rel="stylesheet" href="styles/style.css">
-  <link rel="stylesheet" href="styles/light.css">
-  <link rel="stylesheet" href="styles/dark.css">
-  <script src="scripts/script.js" defer></script>
-</head>
-<body class="page">
-  <header class="hero decorated">
-    <div class="theme-switch" role="group" aria-label="Цветовая тема">
-      <button class="theme-switch__button" type="button" data-theme="light">День</button>
-      <button class="theme-switch__button" type="button" data-theme="auto">Авто</button>
-      <button class="theme-switch__button" type="button" data-theme="dark">Неон</button>
-    </div>
-    <div class="hero__record" aria-hidden="true">REC</div>
-    <div class="hero__copy">
-      <p class="eyebrow">Небольшой гид по вниманию</p>
-      <h1 class="hero__title">no focus<span>.</span></h1>
-      <p class="hero__lead">Что делать, когда не получается делать ничего — и почему внимание так легко ускользает.</p>
-    </div>
-    <a class="scroll-hint" href="#reasons">Листайте ниже <span aria-hidden="true">↓</span></a>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="Почему нам сложно сосредоточиться и как вернуть внимание к важным делам." />
+    <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+    <script src="./scripts/script.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header decorated-zone">
+      <nav class="header__theme-menu" aria-label="Выбор цветовой темы">
+        <ul class="header__theme-menu-list">
+          <li class="header__theme-menu-item">
+            <button class="header__theme-menu-button header__theme-menu-button_type_light" type="button" data-theme="light">
+              День
+            </button>
+          </li>
+          <li class="header__theme-menu-item">
+            <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto" type="button" data-theme="auto" aria-pressed="true">
+              Авто
+            </button>
+          </li>
+          <li class="header__theme-menu-item">
+            <button class="header__theme-menu-button header__theme-menu-button_type_dark" type="button" data-theme="dark">
+              Неон
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <h1 class="header__title">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
+    </header>
 
-  <main class="main-content">
-    <section class="section section--reasons" id="reasons">
-      <div class="section__intro">
-        <p class="section__index">01 / причины</p>
-        <h2>Почему сосредоточиться так сложно?</h2>
-      </div>
-      <div class="article-grid">
-        <article class="article-card">
-          <h3>Многозадачность</h3>
-          <p>Когда одновременно открыто десять вкладок, переписка не умолкает, а список дел растёт, мозгу приходится постоянно переключать контекст. Кажется, что мы делаем несколько вещей сразу, но чаще просто перескакиваем между ними — и тратим силы на каждое возвращение.</p>
-        </article>
-        <article class="article-card">
-          <h3>Быстрые награды</h3>
-          <p>Уведомление, новое сообщение или короткое видео обещают мгновенный интерес. Большая задача обычно награждает не сразу, поэтому рука сама тянется к чему-то простому и приятному. Так формируется привычка искать стимул вместо того, чтобы продолжать начатое.</p>
-        </article>
-        <article class="article-card">
-          <h3>Усталость и тревога</h3>
-          <p>Невозможно сохранять одинаковую концентрацию весь день. Недосып, напряжение и беспокойство занимают часть внимания, даже когда мы этого не замечаем. Иногда проблема не в дисциплине, а в том, что ресурсу просто нужен перерыв.</p>
-        </article>
-      </div>
-    </section>
+    <main class="content">
+      <section class="content__section content__section_type_reasons" aria-labelledby="reasons-title">
+        <h2 class="content__section-title" id="reasons-title">Почему сосредоточиться так сложно</h2>
+        <div class="content__articles">
+          <article class="content__article">
+            <h3 class="content__article-title title-decor">Многозадачность</h3>
+            <p class="content__text">
+              Особенно сложно сосредоточиться, когда задач много и все они — важные.
+              Где же легендарная многозадачность, когда она нужна нам? А дело в том,
+              что её просто не существует. Исследователи
+              <a class="content__link" href="https://www.apa.org/topics/research/multitasking">выяснили</a>,
+              что мозгу тяжело концентрироваться даже на двух делах одновременно.
+              Когда в поле внимания попадает несколько важных задач, организм
+              напрягается, и работать становится сложнее.
+            </p>
+          </article>
+          <article class="content__article">
+            <h3 class="content__article-title title-decor">Дофамин</h3>
+            <p class="content__text">
+              В невозможности сосредоточиться участвует и система вознаграждения
+              мозга. Мы часто отвлекаемся от важной задачи на что-то более приятное:
+              например, проверяем сообщения или смотрим короткие видео. Быстрый
+              интерес приносит удовольствие, и постепенно становится привычкой
+              переключаться на новые стимулы вместо завершения начатого дела.
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="section section--factors">
-      <div class="section__intro">
-        <p class="section__index">02 / отвлекающие факторы</p>
-        <h2>Что сбивает фокус?</h2>
-      </div>
-      <div class="factor-list">
-        <article class="factor">
-          <span class="factor__number">A</span>
-          <div><h3>Постоянные уведомления</h3><p>Даже короткий взгляд на экран прерывает ход мысли. Отключите необязательные сигналы и выделите отдельное время для сообщений.</p></div>
-        </article>
-        <article class="factor">
-          <span class="factor__number">B</span>
-          <div><h3>Слишком большие задачи</h3><p>Размытая цель пугает и не подсказывает, с чего начать. Разбейте работу на шаги, которые реально выполнить за один подход.</p></div>
-        </article>
-        <article class="factor">
-          <span class="factor__number">C</span>
-          <div><h3>Отсутствие пауз</h3><p>Попытка работать без остановки снижает качество внимания. Короткий отдых помогает восстановиться и вернуться к делу.</p></div>
-        </article>
-      </div>
-    </section>
+      <section class="content__section content__section_type_factors" aria-labelledby="factors-title">
+        <h2 class="content__section-title" id="factors-title">Что снижает концентрацию внимания?</h2>
+        <div class="content__articles">
+          <article class="content__article">
+            <h3 class="content__article-title title-decor">Концентрация</h3>
+            <p class="content__text">
+              Стрессовая ситуация заставляет мозг постоянно следить за окружающей
+              средой. Например, читать новости вместо работы. Но быть собранными
+              всё время невозможно: концентрации тоже нужен отдых.
+            </p>
+          </article>
+          <article class="content__article">
+            <h3 class="content__article-title title-decor">Еда</h3>
+            <p class="content__text">
+              Сладости и другие быстрые углеводы дают энергию быстро, но эффект
+              проходит так же скоро. После этого может появиться усталость и
+              желание снова перекусить чем-нибудь сладким.
+            </p>
+          </article>
+          <article class="content__article">
+            <h3 class="content__article-title title-decor">Гаджеты</h3>
+            <p class="content__text">
+              Когда одновременно открыты мессенджер, видео и рабочий документ,
+              мозг постоянно переключается между задачами. Чем чаще происходят
+              такие переключения, тем труднее вернуться к спокойной работе.
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="section section--tips">
-      <div class="section__intro">
-        <p class="section__index">03 / практика</p>
-        <h2>Как вернуть внимание?</h2>
-      </div>
-      <div class="tips-content">
-        <p class="tips-content__subtitle">Пять небольших действий, с которых можно начать уже сегодня</p>
-        <ol class="tips">
-          <li><h3>Сформулируйте один следующий шаг</h3><p>Не «закончить проект», а «открыть документ и написать первый абзац». Конкретное действие снижает сопротивление началу.</p></li>
-          <li><h3>Уберите лишние стимулы</h3><p>Закройте ненужные вкладки, положите телефон экраном вниз и оставьте на столе только то, что нужно для текущей задачи.</p></li>
-          <li><h3>Работайте короткими отрезками</h3><p>Попробуйте 25 минут работы и 5 минут отдыха. Подберите ритм под себя — важнее регулярность, а не строгий таймер.</p></li>
-          <li><h3>Сделайте паузу и подвигайтесь</h3><p>Встаньте, разомнитесь, проветрите комнату или ненадолго выйдите на улицу. Смена обстановки помогает переключиться.</p></li>
-          <li><h3>Подведите итог</h3><p>В конце подхода запишите, что получилось и с чего продолжите. Так будет проще вернуться к задаче после перерыва.</p></li>
-        </ol>
-      </div>
-    </section>
+      <section class="content__section content__section_type_tips" aria-labelledby="tips-title">
+        <h2 class="content__section-title" id="tips-title">
+          Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)
+        </h2>
+        <div class="content__tips">
+          <h3 class="content__article-title title-decor">5 простых (на самом деле не очень) советов</h3>
+          <ol class="content__tips-list">
+            <li class="content__tip">
+              <h4 class="content__article-title content__article-title_weight_regular title-decor">Представьте небо и облака</h4>
+              <p class="content__text">
+                Попробуйте ненадолго закрыть глаза и представить чистое небо.
+                Пусть облака станут образом тревожных мыслей. Такое упражнение
+                помогает вернуться к настоящему моменту и переключить внимание
+                с беспокойства на текущую задачу.
+              </p>
+            </li>
+            <li class="content__tip">
+              <h4 class="content__article-title content__article-title_weight_regular title-decor">Включите музыку</h4>
+              <p class="content__text">
+                Подойдёт спокойная музыка без резких изменений громкости и темпа.
+                Можно попробовать белый шум или инструментальный плейлист, который
+                не будет перетягивать на себя внимание.
+              </p>
+            </li>
+            <li class="content__tip">
+              <h4 class="content__article-title content__article-title_weight_regular title-decor">Прогуляйтесь</h4>
+              <p class="content__text">
+                Небольшая прогулка помогает сменить обстановку и отвлечься от
+                экрана. Выберите спокойный маршрут, например парк или тихую улицу.
+                Даже двадцати минут может быть достаточно для перерыва.
+              </p>
+            </li>
+            <li class="content__tip">
+              <h4 class="content__article-title content__article-title_weight_regular title-decor">Хорошо ешьте</h4>
+              <p class="content__text">
+                Старайтесь питаться регулярно и добавлять в рацион продукты,
+                содержащие клетчатку: овощи, ягоды, бобовые, цельнозерновые крупы
+                и хлеб.
+              </p>
+            </li>
+            <li class="content__tip">
+              <h4 class="content__article-title content__article-title_weight_regular title-decor">Читайте</h4>
+              <p class="content__text">
+                Бумажная книга помогает тренировать длительное внимание.
+                Начните с нескольких страниц в день и постепенно увеличивайте
+                время, которое проводите за чтением.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-    <section class="visual-section">
-      <div class="section__intro">
-        <p class="section__index">04 / перезагрузка</p>
-        <h2>Небольшие напоминания</h2>
-      </div>
-      <div class="visual-grid" aria-label="Иллюстрации для перерыва">
-        <figure class="visual visual--wide"><img src="images/visual-sky.svg" alt="Абстрактное небо с солнцем и облаками"><figcaption>Смотрите на горизонт</figcaption></figure>
-        <figure class="visual"><img src="images/visual-break.svg" alt="Чашка чая на столе"><figcaption>Сделайте паузу</figcaption></figure>
-        <figure class="visual"><img src="images/visual-book.svg" alt="Открытая книга"><figcaption>Читайте понемногу</figcaption></figure>
-        <figure class="visual visual--wide"><img src="images/visual-walk.svg" alt="Дорога среди деревьев"><figcaption>Выйдите на прогулку</figcaption></figure>
-      </div>
-    </section>
-  </main>
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 class="gallery__title title-decor" id="gallery-title">А можно в картинках?</h2>
+        <div class="gallery__images">
+          <img class="gallery__image gallery__image_type_sunset" src="./images/sunset.svg" alt="Розовый закат над морем" loading="lazy" />
+          <img class="gallery__image gallery__image_type_ice-cream" src="./images/ice-cream.svg" alt="Мороженое в вазочке" loading="lazy" />
+          <img class="gallery__image gallery__image_type_tape" src="./images/tape.svg" alt="Аудиокассета и музыкальная лента" loading="lazy" />
+          <img class="gallery__image gallery__image_type_books" src="./images/books.svg" alt="Стопка книг и чашка" loading="lazy" />
+          <img class="gallery__image gallery__image_type_street" src="./images/street.svg" alt="Городская улица на закате" loading="lazy" />
+        </div>
+      </section>
+    </main>
 
-  <footer class="footer decorated">
-    <p class="footer__word">focus<span>.</span></p>
-    <p class="footer__note">Внимание — это ресурс. Распоряжайтесь им бережно.</p>
-  </footer>
-</body>
+    <footer class="footer decorated-zone">
+      <p class="footer__title">focus</p>
+    </footer>
+  </body>
 </html>
