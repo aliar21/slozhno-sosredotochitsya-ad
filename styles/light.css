@@ -1,2 +1,27 @@
-:root.theme-light .hero{background:radial-gradient(ellipse at 82% 22%,rgba(181,47,120,.16),transparent 34%),linear-gradient(135deg,var(--bg),var(--surface))}
-:root.theme-light .hero__title{ text-shadow:5px 5px 0 #f1dce9}
+:root.theme-light {
+  --page-background-image: linear-gradient(135deg, #fff1f7 0%, #ffe1ef 50%, #fff1f7 100%);
+  --page-background-color: #fff1f7;
+  --accent-color: #ff8dcb;
+  --interface-color: #353430;
+  --accent-color-hover: rgb(53 52 48 / 0.4);
+  --text-color: #353430;
+  --title-color: #353430;
+  --heading-color: #ffc2e6;
+  --rec-display: none;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark):not(.theme-light) {
+    --page-background-image: linear-gradient(135deg, #fff1f7 0%, #ffe1ef 50%, #fff1f7 100%);
+    --page-background-color: #fff1f7;
+    --accent-color: #ff8dcb;
+    --interface-color: #353430;
+    --accent-color-hover: rgb(53 52 48 / 0.4);
+    --text-color: #353430;
+    --title-color: #353430;
+    --heading-color: #ffc2e6;
+    --rec-display: none;
+    color-scheme: light;
+  }
+}
