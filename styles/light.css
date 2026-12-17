@@ -1,5 +1,5 @@
 :root.theme-light {
-  --page-background-image: linear-gradient(135deg, #fff1f7 0%, #ffe1ef 50%, #fff1f7 100%);
+  --page-background-image: url('../images/cover-image-light.png');
   --page-background-color: #fff1f7;
   --accent-color: #ff8dcb;
   --interface-color: #353430;
@@ -13,7 +13,7 @@
 
 @media (prefers-color-scheme: light) {
   :root:not(.theme-dark):not(.theme-light) {
-    --page-background-image: linear-gradient(135deg, #fff1f7 0%, #ffe1ef 50%, #fff1f7 100%);
+    --page-background-image: url('../images/cover-image-light.png');
     --page-background-color: #fff1f7;
     --accent-color: #ff8dcb;
     --interface-color: #353430;
