@@ -1,52 +1,27 @@
-(function initTheme() {
-  const theme = localStorage.getItem('theme');
-  if (theme) {
-    setTheme(theme);
-  }
-})();
+(() => {
+  const root = document.documentElement;
+  const buttons = [...document.querySelectorAll('[data-theme]')];
+  const storageKey = 'focus-page-theme';
+  const allowed = new Set(['light', 'dark', 'auto']);
 
-document.addEventListener('DOMContentLoaded', () => {
-  const currentTheme = [...document.documentElement.classList]
-    .find((cn) => cn.startsWith('theme-'))
-    ?.replace('theme-', '');
-  const themeButtons = [
-    ...document.querySelectorAll('.header__theme-menu-button'),
-  ];
-  setActiveButton(themeButtons, currentTheme);
-
-  themeButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const chosenTheme = [...button.classList]
-        .find((cn) => cn.includes('_type_'))
-        .split('_type_')[1];
-      setTheme(chosenTheme);
-      setActiveButton(themeButtons, chosenTheme);
+  function applyTheme(theme) {
+    const safeTheme = allowed.has(theme) ? theme : 'auto';
+    root.classList.remove('theme-light', 'theme-dark');
+    if (safeTheme !== 'auto') root.classList.add(`theme-${safeTheme}`);
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.theme === safeTheme));
     });
-  });
-});
-
-function setTheme(theme) {
-  document.documentElement.className = '';
-  document.documentElement.classList.add(`theme-${theme}`);
-  localStorage.setItem('theme', theme);
-}
-
-function setActiveButton(buttonsArray, theme) {
-  buttonsArray.forEach((button) => {
-    button.classList.remove('header__theme-menu-button_active');
-    button.removeAttribute('disabled');
-  });
-  const target = buttonsArray.find((button) =>
-    button.classList.contains(`header__theme-menu-button_type_${theme}`)
-  );
-  if (target) {
-    target.classList.add('header__theme-menu-button_active');
-    target.setAttribute('disabled', true);
-  } else {
-    const autoButton = document.querySelector(
-      '.header__theme-menu-button_type_auto'
-    );
-    autoButton.classList.add('header__theme-menu-button_active');
-    autoButton.setAttribute('disabled', true);
+    try { localStorage.setItem(storageKey, safeTheme); } catch (_) { /* storage may be disabled */ }
   }
-}
+
+  let saved = 'auto';
+  try {
+    const value = localStorage.getItem(storageKey);
+    if (value && allowed.has(value)) saved = value;
+  } catch (_) { /* use the system preference */ }
+
+  applyTheme(saved);
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => applyTheme(button.dataset.theme));
+  });
+})();
