@@ -1,5 +1,5 @@
 :root.theme-dark {
-  --page-background-image: linear-gradient(135deg, #000028 0%, #17113f 48%, #000028 100%);
+  --page-background-image: url('../images/cover-image-dark.png');
   --page-background-color: #000028;
   --accent-color: #ff0070;
   --interface-color: var(--accent-color);
